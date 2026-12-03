@@ -6,17 +6,18 @@ export default function Instalaciones() {
 const I = '/images/micos/'
 const face = (cls: string, o: any) => ({ cls, img: !!o.src, info: !o.src, bg: o.bg || '#FFF9EC', ink: o.ink || '#203048', src: o.src || '', alt: o.alt || '', title: o.title || '', w: o.w || 0, h: o.h || 0 })
 const PC = [
-  { tag: '2–3 años', name: 'Aula 2–3 años', text: 'Amplia, con mucha luz y mesas bajas de colores.', chips: ['Pizarra', 'Espejo', 'Rincón de cunas'], c: '#83AF15', ph: [[I + 'verde_pizarra.jpg', 'Aula verde, pizarra y hamaca', 1535, 1024], [I + 'verde_cunas.jpg', 'Aula verde, cunas y colchoneta', 1448, 1086]] },
-  { tag: '1–2 años', name: 'Aula naranja', text: 'Aquí trabajan en grupo y lo tienen todo a mano.', chips: ['Mesas hexagonales', 'Estanterías a su altura', 'Percheros con su nombre'], c: '#E47C0A', ph: [[I + 'naranja_mesas.jpg', 'Aula naranja con mesas hexagonales', 1535, 1024], [I + 'naranja_perchas.jpg', 'Aula naranja, percheros y ventana', 640, 426]] },
+  { tag: 'Bebés', name: 'Aula bebés', text: 'Tranquila y luminosa, con cunas para la siesta.', chips: ['Cunas', 'Luz natural'], c: '#008FC5', ph: [[I + 'cunas.jpg', 'Aula de bebés con cunas', 1536, 1024]] },
+  { tag: '1–2 años', name: 'Aula verde', text: 'Amplia, con mucha luz y mesas bajas de colores.', chips: ['Pizarra', 'Espejo', 'Rincón de cunas'], c: '#83AF15', ph: [[I + 'verde_pizarra.jpg', 'Aula verde, pizarra y hamaca', 1535, 1024], [I + 'verde_cunas.jpg', 'Aula verde, cunas y colchoneta', 1448, 1086]] },
+  { tag: '2–3 años', name: 'Aula naranja', text: 'Aquí trabajan en grupo y lo tienen todo a mano.', chips: ['Mesas hexagonales', 'Estanterías a su altura', 'Percheros con su nombre'], c: '#E47C0A', ph: [[I + 'naranja_mesas.jpg', 'Aula naranja con mesas hexagonales', 1535, 1024], [I + 'naranja_perchas.jpg', 'Aula naranja, percheros y ventana', 640, 426]] },
   { tag: 'Aula', name: 'Aula amarilla', text: 'La sala más alegre: banderines, sillas de colores y percheros con sus dibujos.', chips: ['Aire acondicionado'], c: '#EBC645', ph: [[I + 'amarilla_a.jpg', 'Aula amarilla con banderines y mesa hexagonal', 768, 1024], [I + 'amarilla_b.jpg', 'Aula amarilla, mesas y sillas de colores', 640, 426]] },
-  { tag: 'Cuidado', name: 'Baños adaptados', text: 'Hechos a su tamaño y con cambiador. Y para dormir, una sala de cunas tranquila.', chips: ['Cambiador', 'Sala de cunas', 'Suelo radiante'], c: '#008FC5', ph: [[I + 'cunas.jpg', 'Sala de cunas', 1536, 1024], [I + 'banos.jpg', 'Baños infantiles con azulejos de colores', 426, 640]] },
+  { tag: 'Cuidado', name: 'Baños adaptados', text: 'Lavabos e inodoros a su tamaño.', chips: ['Suelo radiante'], c: '#0079A8', ph: [[I + 'banos.jpg', 'Baños infantiles con azulejos de colores', 426, 640]] },
   { tag: 'Exterior', name: 'Jardín y edificio', text: 'Un edificio independiente con su propio jardín, donde salen a jugar.', chips: ['Césped', 'Tobogán', 'Mural de arcoíris'], c: '#E23200', ph: [[I + 'jardin.jpg', 'Jardín privado', 1448, 1086], [I + 'banderola.jpg', 'Banderola con los cubos de Micos', 1086, 1448]] }
 ]
 const pcubes = PC.map((p, i) => {
   const sides: any[] = p.ph.map((x: any) => ({ src: x[0], alt: x[1], w: x[2], h: x[3] }))
-  const ink = p.c === '#008FC5' || p.c === '#E23200' ? '#FFFFFF' : '#203048'
+  const ink = p.c === '#008FC5' || p.c === '#0079A8' || p.c === '#E23200' ? '#FFFFFF' : '#203048'
   return { ...p, o1: i % 2 ? 2 : 1, o2: i % 2 ? 1 : 2, rot: i % 2 ? '8deg' : '-8deg', chips: p.chips.map((t) => ({ t })),
-    faces: [face('pf0', sides[0]), face('pf1', sides[1]), face('pf2', sides[2] || { bg: p.c, ink, title: p.name }), face('pf3', { bg: p.c, ink, title: p.name }), face('pf4', { bg: '#EBC645', title: '' }), face('pf5', { bg: p.c, title: '' })] }
+    faces: [face('pf0', sides[0]), face('pf1', sides[1] || { bg: p.c, ink, title: p.name }), face('pf2', sides[2] || { bg: p.c, ink, title: p.name }), face('pf3', { bg: p.c, ink, title: p.name }), face('pf4', { bg: '#EBC645', title: '' }), face('pf5', { bg: p.c, title: '' })] }
 })
 const v: any = { pcubes }
 

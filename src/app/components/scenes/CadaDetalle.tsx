@@ -9,7 +9,7 @@ export default function CadaDetalle() {
     ['aulas', 'Un aula para cada edad', 'Cada grupo de edad tiene su propio espacio, con luz natural y material a su altura.', '#008FC5', '#FFFFFF'],
     ['jardin', 'Jardín privado', 'Juego al aire libre cada día, sin salir de la escuela.', '#83AF15', '#203048'],
     ['calef', 'Calefacción', 'Aulas a una temperatura constante y agradable en los inviernos de Guadalajara.', '#E47C0A', '#203048'],
-    ['suelo', 'Suelo radiante', 'Gatean, juegan y se sientan en el suelo: por eso el calor sale de ahí.', '#EBC645', '#203048'],
+    ['suelo', 'Suelo radiante', 'El calor sale del suelo, así pueden gatear y jugar a gusto.', '#EBC645', '#203048'],
     ['aire', 'Aire acondicionado', 'En verano, las aulas siguen frescas.', '#FFF9EC', '#203048'],
     ['puerta', 'Puertas pivotantes', 'Así los dedos pequeños no se quedan atrapados.', '#E23200', '#FFFFFF']
   ]

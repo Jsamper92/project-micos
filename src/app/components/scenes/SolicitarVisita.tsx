@@ -31,7 +31,7 @@ export default function SolicitarVisita() {
 </div>
 <div aria-live="polite" style={{ flex: "1", padding: "18px 14px", display: "flex", flexDirection: "column", gap: "10px", overflow: "hidden" }}>
 <p style={{ margin: "0 auto 6px", background: "#FFF6D6", color: "#5A4A1A", fontSize: "12px", padding: "5px 10px", borderRadius: "8px", textAlign: "center", maxWidth: "90%" }}>Así quedará tu mensaje de WhatsApp</p>
-<div className="bubbleIn" style={{ alignSelf: "flex-start", maxWidth: "82%", background: "#FFFFFF", color: "#111", borderRadius: "4px 16px 16px 16px", padding: "10px 12px", fontSize: "15px", boxShadow: "0 1px 1px rgba(0,0,0,.12)" }}>¡Hola! Somos Micos. ¿Cómo te llamas? Así sabemos con quién hablamos.<span style={{ display: "block", textAlign: "right", fontSize: "11px", color: "#667" }}>09:00</span></div>
+<div className="bubbleIn" style={{ alignSelf: "flex-start", maxWidth: "82%", background: "#FFFFFF", color: "#111", borderRadius: "4px 16px 16px 16px", padding: "10px 12px", fontSize: "15px", boxShadow: "0 1px 1px rgba(0,0,0,.12)" }}>¡Hola! Soy Micos. ¿Cómo te llamas?<span style={{ display: "block", textAlign: "right", fontSize: "11px", color: "#667" }}>09:00</span></div>
 {v.hasName && (<>
 <div className={v.bubbleCls} style={{ alignSelf: "flex-end", maxWidth: "86%", background: "#D9FDD3", color: "#111", borderRadius: "16px 4px 16px 16px", padding: "10px 12px", fontSize: "15px", boxShadow: "0 1px 1px rgba(0,0,0,.12)" }}>{v.waMsg}<span style={{ display: "flex", justifyContent: "flex-end", gap: "4px", fontSize: "11px", color: "#667" }}>ahora</span></div>
 </>)}

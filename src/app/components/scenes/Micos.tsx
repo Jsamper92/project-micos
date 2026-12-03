@@ -5,7 +5,7 @@ export default function Micos() {
 const FC = ['#008FC5', '#E47C0A', '#83AF15', '#E23200', '#EBC645']
 const floats: any[] = []
 for (let i = 0; i < 12; i++) floats.push({ x: ((i * 29 + 7) % 92) + '%', y: ((i * 13 + 4) % 95) + '%', s: (36 + (i * 17) % 60) + 'px', c: FC[i % 5], f: i % 3 === 0 ? FC[(i + 2) % 5] : 'transparent', r: ((i % 2 ? 1 : -1) * (180 + i * 40)) + 'deg', dy: (-200 - (i * 53) % 400) + 'px' })
-const marqT = ['Abierto en verano', 'Horario flexible', 'Edificio independiente', 'Jardín privado', 'Suelo radiante', 'Puertas pivotantes', 'Cada día, a su ritmo']
+const marqT = ['Abierto todo el año salvo la segunda quincena de agosto', 'Horario flexible', 'Edificio independiente', 'Jardín privado', 'Suelo radiante', 'Puertas pivotantes', 'Cada día, a su ritmo']
 const marq = marqT.concat(marqT).map((t, i) => ({ t, c: FC[i % 5] }))
 const why = [
   { n: '01', t: 'A su ritmo', d: 'Cada peque es único. Le conocemos por su nombre y adaptamos el día a su ritmo.', c: '#0079A8', ink: '#FFFFFF', rot: '-14deg' },
@@ -33,7 +33,7 @@ const v: any = { floats, marq, why, tour }
 <Link href="/instalaciones" className="btnP pop" style={{ textDecoration: "none", background: "#FFFFFF", color: "#203048", border: "3px solid #203048" }}>Ver instalaciones</Link>
 </div>
 <ul className="fall" style={{ animationDelay: "0.48s", listStyle: "none", margin: "10px 0 0", padding: "0", display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "10px" }}>
-<li className="chip">Abierto en verano</li><li className="chip">Horario flexible</li><li className="chip">Jardín privado</li>
+<li className="chip">Abierto todo el año salvo la segunda quincena de agosto</li><li className="chip">Horario flexible</li><li className="chip">Jardín privado</li>
 </ul>
 <p className="fall" style={{ animationDelay: "0.57s", margin: "20px 0 0", fontWeight: "700" }}><span className="bob" aria-hidden="true">↓</span> Sigue bajando para conocer la escuela</p>
 </section>

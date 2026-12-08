@@ -5,12 +5,12 @@ export default function Micos() {
 const FC = ['#008FC5', '#E47C0A', '#83AF15', '#E23200', '#EBC645']
 const floats: any[] = []
 for (let i = 0; i < 12; i++) floats.push({ x: ((i * 29 + 7) % 92) + '%', y: ((i * 13 + 4) % 95) + '%', s: (36 + (i * 17) % 60) + 'px', c: FC[i % 5], f: i % 3 === 0 ? FC[(i + 2) % 5] : 'transparent', r: ((i % 2 ? 1 : -1) * (180 + i * 40)) + 'deg', dy: (-200 - (i * 53) % 400) + 'px' })
-const marqT = ['Abierto todo el año salvo la segunda quincena de agosto', 'Horario flexible', 'Edificio independiente', 'Jardín privado', 'Suelo radiante', 'Puertas pivotantes', 'Cada día, a su ritmo']
+const marqT = ['Abierto todo el año', 'Horario flexible', 'Edificio independiente', 'Jardín privado', 'Suelo radiante', 'Puertas pivotantes', 'Cada día, a su ritmo']
 const marq = marqT.concat(marqT).map((t, i) => ({ t, c: FC[i % 5] }))
 const why = [
   { n: '01', t: 'A su ritmo', d: 'Cada peque es único. Le conocemos por su nombre y adaptamos el día a su ritmo.', c: '#0079A8', ink: '#FFFFFF', rot: '-14deg' },
   { n: '02', t: 'Casa y escuela, de la mano', d: 'Lo que cuidas en casa, lo cuidamos aquí también.', c: '#E47C0A', ink: '#203048', rot: '10deg' },
-  { n: '03', t: 'Nos adaptamos a ti', d: 'Horario flexible, días sueltos y abierto todo el año salvo la segunda quincena de agosto.', c: '#83AF15', ink: '#203048', rot: '-8deg' },
+  { n: '03', t: 'Nos adaptamos a ti', d: 'Horario flexible, días sueltos y abierto todo el año.', c: '#83AF15', ink: '#203048', rot: '-8deg' },
   { n: '04', t: 'Seguro y cálido', d: 'Calefacción por suelo radiante, A/A y puertas pivotantes.', c: '#EBC645', ink: '#203048', rot: '14deg' }
 ]
 const I = '/images/micos/'
@@ -33,7 +33,7 @@ const v: any = { floats, marq, why, tour }
 <Link href="/instalaciones" className="btnP pop" style={{ textDecoration: "none", background: "#FFFFFF", color: "#203048", border: "3px solid #203048" }}>Ver instalaciones</Link>
 </div>
 <ul className="fall" style={{ animationDelay: "0.48s", listStyle: "none", margin: "10px 0 0", padding: "0", display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "10px" }}>
-<li className="chip">Abierto todo el año salvo la segunda quincena de agosto</li><li className="chip">Horario flexible</li><li className="chip">Jardín privado</li>
+<li className="chip">Abierto todo el año</li><li className="chip">Horario flexible</li><li className="chip">Jardín privado</li>
 </ul>
 <p className="fall" style={{ animationDelay: "0.57s", margin: "20px 0 0", fontWeight: "700" }}><span className="bob" aria-hidden="true">↓</span> Sigue bajando para conocer la escuela</p>
 </section>
@@ -81,7 +81,6 @@ const v: any = { floats, marq, why, tour }
 <div className="pad g2" style={{ maxWidth: "1360px", margin: "0 auto", padding: "140px 32px", display: "grid", gridTemplateColumns: "1.2fr 1fr", gap: "48px", alignItems: "center" }}>
 <div style={{ display: "flex", flexDirection: "column", gap: "26px", alignItems: "flex-start" }}>
 <h2 id="cta-t" className="sr hT" style={{ margin: "0", fontFamily: "var(--font-display), sans-serif", fontWeight: "800", fontSize: "128px", lineHeight: ".84", letterSpacing: "-0.055em" }}>Ven a conocernos</h2>
-<p className="sr" style={{ "--rot": "3deg", margin: "0", fontSize: "20px", maxWidth: "520px" } as React.CSSProperties}>Ven a conocer la escuela por dentro y por fuera. Sin compromiso.</p>
 <div className="sr" style={{ "--rot": "-5deg", display: "flex", flexWrap: "wrap", gap: "14px", alignItems: "center" } as React.CSSProperties}><Link href="/solicitar-visita" className="btnP pop" style={{ textDecoration: "none", background: "#203048", color: "#FFF9EC" }}>Solicitar visita</Link><a href="https://wa.me/34675733140?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Micos." target="_blank" rel="noopener" style={{ fontWeight: "700" }}>WhatsApp</a><a href="tel:+34675733140" aria-label="Llamar a Micos al 675 733 140" style={{ fontWeight: "700" }}>675 733 140</a></div>
 </div>
 <div className="sr" style={{ "--rot": "8deg" } as React.CSSProperties}><img loading="lazy" decoding="async" src="/images/micos/banderola.jpg" alt="La banderola de Micos, con los cubos de colores, en la fachada de la escuela" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", border: "3px solid #203048", borderRadius: "220px 220px 30px 30px", display: "block", boxShadow: "14px 14px 0 #203048" }} width="1086" height="1448" /></div>
